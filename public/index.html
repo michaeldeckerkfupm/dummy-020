@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="020">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#45334f">
+<title>ENGL020 Blank Website</title>
+<link rel="icon" type="image/svg+xml" href="./kfupm-favicon.svg">
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a href="#home"><span class="brand"><img src="./kfupm-favicon.svg" alt="" width="31" height="31">KFUPM</span><h1>ENGL020 Blank Website</h1></a></div></header>
+<main class="wrap stack" id="home">
+<section aria-label="Units" class="stack" data-units></section>
+<details class="panel"><summary>Stuff goes here</summary><div class="grid" data-reference></div></details>
+</main>
+<template id="unit"><details class="panel"><summary data-unit-title></summary><div class="grid" data-unit-activities></div></details></template>
+<template id="unit-activity"><section><div class="toolbar"><a class="button" href="#home">All units</a><h2 data-activity-title></h2></div><div class="layout"><section class="panel" aria-label="Source material" data-material></section><section class="panel" aria-label="Practice"><progress value="0" max="1" aria-label="Questions answered"></progress><nav class="question-nav" aria-label="Go to a question"></nav><div data-questions></div><div role="status" data-feedback></div></section></div><nav aria-label="Related reference" data-related-reference></nav></section></template>
+</body></html>
